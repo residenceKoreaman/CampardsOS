@@ -20,3 +20,21 @@ Modern mainstream operating systems have forgotten who owns the machine:
 3. **Uncompromising Hardware Security:** Enforcing strict hardware-level isolation from the kernel floor up—including `W^X` memory policies, `SMEP`/`SMAP`, kernel page-table isolation, and process sandboxing—without sacrificing user control.
 4. **Absolute Authority to the User:** The OS never polices, tracks, or overrides its owner. Full root authority, kernel-level visibility, and total system customization belong unconditionally to the user.
 5. **A Hybrid GUI Fusing macOS & Windows:** Combining the fluid translucency, refined typography, and clean aesthetics of macOS with the productive window snapping, taskbar multitasking, and power-user workflows of Windows.
+
+## Jump In & Hack On It
+
+You don't need to be a kernel wizard to mess around with CampardsOS. Break things, experiment, mod the GUI, tweak the scheduler, test wild ideas in QEMU, or point out what's broken—every experiment is welcome here.
+
+* **Try crazy ideas:** Want to test a wild UI tweak, a weird driver idea, a new test case, or a performance experiment? Fork it, break it, and see what happens.
+* **Report bugs & rough edges:** Early prototypes have plenty of rough edges. Spotting a crash, a build quirk, or an awkward behavior is huge help.
+* **Share suggestions & design thoughts:** Have ideas for features, workflows, security, power savings, or hybrid GUI details? Drop them in and shape where this goes.
+
+## How to Run
+
+1. Install **Visual Studio Code (VS Code)**.
+2. Install **QEMU** (make sure `qemu-system-x86_64` and OVMF/UEFI firmware paths are available on your system).
+3. Extract `CampardsOS` onto your **Desktop** (`Desktop\CampardsOS`).
+4. Open **Command Prompt (`cmd`)** inside the `CampardsOS` folder.
+5. Since the build flow is set up in a `make`-style workflow, run:
+   ```cmd
+   make run
